@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
@@ -8,7 +8,9 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" 
+
+rel="stylesheet">
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -42,11 +44,16 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: var(--bg-light);
       color: var(--text-main);
-      padding-bottom: 128px;
+      padding-bottom: 64px;
       overflow-x: hidden;
     }
 
     h1, h2, h3, h4, .brand-font { font-family: 'Outfit', sans-serif; }
+
+    .text-justify-block {
+      text-align: justify;
+      text-justify: inter-word;
+    }
 
     /* Navbar */
     .app-navbar {
@@ -107,7 +114,10 @@
     }
     .hero-title { font-size: 1.7rem; font-weight: 800; line-height: 1.2; margin-bottom: 10px; }
     .hero-title span { color: var(--accent); }
-    .hero-desc { color: #cbd5e1; font-size: 0.88rem; margin-bottom: 18px; }
+    .hero-desc {
+      color: #cbd5e1; font-size: 0.88rem; margin-bottom: 18px;
+      text-align: justify; text-justify: inter-word;
+    }
 
     .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .btn-hero-buy {
@@ -153,7 +163,9 @@
     .brand-pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
     .filter-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
-    .filter-select { border-radius: 10px; border: 1px solid var(--border-color); font-size: 0.82rem; font-weight: 600; padding: 8px 12px; background-color: #fff; }
+    .filter-select { border-radius: 10px; border: 1px solid var(--border-color); font-size: 0.82rem; font-weight: 600; padding: 8px 12px; background-
+
+color: #fff; }
 
     .btn-shuffle {
       background: #fff; border: 1px solid var(--border-color); color: var(--primary);
@@ -462,22 +474,6 @@
       display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff;
     }
 
-    /* Mobile Bottom Bar (Call / WhatsApp) */
-    .mobile-bottom-bar {
-      position: fixed; bottom: 34px; left: 0; right: 0;
-      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px);
-      border-top: 1px solid var(--border-color); padding: 8px 14px; z-index: 1035;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .bottom-btn-call {
-      background: var(--primary); color: #fff; border-radius: 11px; padding: 9px;
-      font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
-    }
-    .bottom-btn-wa {
-      background: var(--whatsapp); color: #fff; border-radius: 11px; padding: 9px;
-      font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
-    }
-
     /* Fixed Main Page Credit Footer */
     .fixed-credit-footer {
       position: fixed;
@@ -487,9 +483,9 @@
       background: #0f172a;
       color: #e2e8f0;
       border-top: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 8px 14px;
+      padding: 9px 14px;
       text-align: center;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 600;
       z-index: 1040;
       letter-spacing: 0.2px;
@@ -501,7 +497,6 @@
 
     @media (min-width: 768px) {
       body { padding-bottom: 64px; }
-      .mobile-bottom-bar { display: none; }
       .hero-title { font-size: 2.3rem; }
       .brand-title { font-size: 1.15rem; }
       .admin-photos-grid { grid-template-columns: repeat(6, 1fr); }
@@ -569,7 +564,9 @@
         <div class="col-lg-8">
           <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> GARAGE LHAJ SIMOHAMED • Paiement Cash & Reprise</div>
           <h1 class="hero-title">Achetez ou Vendez votre voiture <span>en toute confiance</span></h1>
-          <p class="hero-desc">Voitures contrôlées, kilométrage garanti et démarches rapides. Vous voulez vendre votre véhicule ? Estimation immédiate et paiement rapide !</p>
+          <p class="hero-desc">Voitures contrôlées, kilométrage garanti et démarches rapides. Vous voulez vendre votre véhicule ? Estimation immédiate et 
+
+paiement rapide !</p>
 
           <div class="hero-actions">
             <button class="btn-hero-buy" onclick="switchTab('buy')"><i class="fa-solid fa-car"></i> Voir le Stock</button>
@@ -654,7 +651,7 @@
           <div class="sell-header-icon"><i class="fa-solid fa-handshake"></i></div>
           <div>
             <h5 class="fw-bold mb-1" style="font-size: 1rem;">Vendez votre voiture rapidement</h5>
-            <p class="mb-0 text-dark" style="font-size: 0.8rem;">Envoyez les infos de votre voiture directement sur notre WhatsApp.</p>
+            <p class="mb-0 text-dark text-justify-block" style="font-size: 0.8rem;">Envoyez les infos de votre voiture directement sur notre WhatsApp.</p>
           </div>
         </div>
 
@@ -793,7 +790,7 @@
                 <span class="badge bg-secondary" id="adminPhotoCounter">0 / 6 photos</span>
               </div>
               <input type="file" class="form-control" id="adminImageFile" accept="image/*" multiple onchange="handleAdminPhotosSelect(event)">
-              <small class="text-muted d-block mt-1" style="font-size: 0.75rem;">
+              <small class="text-muted d-block mt-1 text-justify-block" style="font-size: 0.75rem;">
                 Vous pouvez sélectionner entre 1 et 6 photos selon les vues disponibles. La 1ère photo sera la couverture.
               </small>
               <div id="adminPhotosPreviewGrid" class="admin-photos-grid d-none"></div>
@@ -801,7 +798,9 @@
 
             <div class="col-12">
               <label class="form-label fw-bold small">Description & Options *</label>
-              <textarea class="form-control" id="adminDesc" rows="2" placeholder="Ex: Toutes options, caméra de recul, peinture d'origine..." required></textarea>
+              <textarea class="form-control" id="adminDesc" rows="2" placeholder="Ex: Toutes options, caméra de recul, peinture d'origine..." 
+
+required></textarea>
             </div>
 
             <div class="col-12 d-flex gap-2">
@@ -873,7 +872,7 @@
                     <h3 class="fw-extrabold text-success mb-0" id="modalPrice">0 DH</h3>
                   </div>
 
-                  <p class="text-secondary small mb-3" id="modalDesc" style="line-height: 1.55;"></p>
+                  <p class="text-secondary small mb-3 text-justify-block" id="modalDesc" style="line-height: 1.55;"></p>
 
                   <div class="row g-2 text-center">
                     <div class="col-4">
@@ -912,7 +911,9 @@
                 </a>
               </div>
               <div class="col-6">
-                <a href="#" id="modalWaBtn" target="_blank" class="btn btn-success w-100 py-2 fw-bold rounded-3 d-flex align-items-center justify-content-center gap-2">
+                <a href="#" id="modalWaBtn" target="_blank" class="btn btn-success w-100 py-2 fw-bold rounded-3 d-flex align-items-center justify-
+
+content-center gap-2">
                   <i class="fa-brands fa-whatsapp fs-5"></i>
                   <span>WhatsApp</span>
                 </a>
@@ -923,12 +924,6 @@
 
       </div>
     </div>
-  </div>
-
-  <!-- Sticky Mobile Bottom Bar (Call / WhatsApp) -->
-  <div class="mobile-bottom-bar" id="mobileBottomBar">
-    <a href="tel:+212661439062" class="bottom-btn-call"><i class="fa-solid fa-phone-volume"></i> Appeler</a>
-    <a href="https://wa.me/212661439062?text=Salam%20GARAGE%20LHAJ%20SIMOHAMED%2C%20bghit%20m3loumat%203la%20les%20voitures." target="_blank" class="bottom-btn-wa"><i class="fa-brands fa-whatsapp fs-5"></i> WhatsApp</a>
   </div>
 
   <!-- Footer Fixe Crédit Principal -->
@@ -1001,7 +996,9 @@
     }
 
     function getCarWhatsAppUrl(car) {
-      const msg = `Salam ${GARAGE_NAME}, bghit nstafsar 3la had la voiture li f le site :\n🚗 *${car.model}* (${car.year})\n💰 Prix : ${formatPrice(car.price)}\n⛽ ${car.fuel} | ${car.km}`;
+      const msg = `Salam ${GARAGE_NAME}, bghit nstafsar 3la had la voiture li f le site :\n🚗 *${car.model}* (${car.year})\n💰 Prix : ${formatPrice
+
+(car.price)}\n⛽ ${car.fuel} | ${car.km}`;
       return `https://wa.me/${GARAGE_PHONE}?text=${encodeURIComponent(msg)}`;
     }
 
@@ -1105,7 +1102,9 @@
 
       const filtered = carsData.filter(car => {
         const matchBrand = selectedBrand === "ALL" || (car.brand && car.brand.toLowerCase() === selectedBrand.toLowerCase());
-        const matchSearch = (car.model && car.model.toLowerCase().includes(search)) || (car.brand && car.brand.toLowerCase().includes(search)) || car.year.toString().includes(search);
+        const matchSearch = (car.model && car.model.toLowerCase().includes(search)) || (car.brand && car.brand.toLowerCase().includes(search)) || 
+
+car.year.toString().includes(search);
         const matchFuel = fuel === "ALL" || car.fuel === fuel;
         const matchGear = gear === "ALL" || car.gear === gear;
         return matchBrand && matchSearch && matchFuel && matchGear;
@@ -1125,7 +1124,6 @@
       document.getElementById("section-admin").classList.add("d-none");
       document.getElementById("heroBanner").classList.remove("d-none");
       document.getElementById("publicTabsWrapper").classList.remove("d-none");
-      document.getElementById("mobileBottomBar").classList.remove("d-none");
 
       const buySec = document.getElementById("section-buy");
       const sellSec = document.getElementById("section-sell");
@@ -1179,7 +1177,9 @@
 
     function updateModalGalleryUI() {
       document.getElementById("modalImg").src = currentModalImages[currentModalIndex];
-      document.getElementById("modalPhotoCounter").innerHTML = `<i class="fa-solid fa-camera"></i> ${currentModalIndex + 1} / ${currentModalImages.length}`;
+      document.getElementById("modalPhotoCounter").innerHTML = `<i class="fa-solid fa-camera"></i> ${currentModalIndex + 1} / 
+
+${currentModalImages.length}`;
 
       const prevBtn = document.getElementById("modalPrevBtn");
       const nextBtn = document.getElementById("modalNextBtn");
@@ -1244,7 +1244,9 @@
       const phone = document.getElementById("sellPhone").value.trim();
       const notes = document.getElementById("sellNotes").value.trim();
 
-      const msg = `Salam ${GARAGE_NAME}, bghit nbi3 ma voiture :\n🚗 *Modèle :* ${model}\n📅 *Année :* ${year}\n🛣️ *Km :* ${km} km\n⛽ *Carburant :* ${fuel} (${gear})\n💰 *Prix :* ${price ? formatPrice(price) : 'À estimer'}\n📍 *Ville :* ${city}\n📞 *Tél :* ${phone}${notes ? '\n📝 *Notes :* ' + notes : ''}`;
+      const msg = `Salam ${GARAGE_NAME}, bghit nbi3 ma voiture :\n🚗 *Modèle :* ${model}\n📅 *Année :* ${year}\n🛣️ *Km :* ${km} km\n⛽ *Carburant :* ${fuel} 
+
+(${gear})\n💰 *Prix :* ${price ? formatPrice(price) : 'À estimer'}\n📍 *Ville :* ${city}\n📞 *Tél :* ${phone}${notes ? '\n📝 *Notes :* ' + notes : ''}`;
       window.open(`https://wa.me/${GARAGE_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
@@ -1295,7 +1297,6 @@
       document.getElementById("publicTabsWrapper").classList.add("d-none");
       document.getElementById("section-buy").classList.add("d-none");
       document.getElementById("section-sell").classList.add("d-none");
-      document.getElementById("mobileBottomBar").classList.add("d-none");
       document.getElementById("section-admin").classList.remove("d-none");
 
       document.getElementById("adminToggleBtn").classList.add("active-admin");
